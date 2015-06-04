@@ -1,2 +1,1 @@
-Welcome to the grasshopper-primer wiki!
-Getting Started
+* [Getting Started](https://github.com/modelab/grasshopper-primer/wiki/Getting-Started-with-the-Primer)
