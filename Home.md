@@ -1,5 +1,5 @@
 # Contribute to the Grasshopper Primer #
-We hope you have found the Grasshopper Primer to be useful in learning how to take advantage of what Grasshopper can do. If you are interested in helping make the Primer even better, here's how!
+This wiki is written for people who want to help improve the Grasshopper Primer by contributing new content or suggesting changes. If you are looking for the Grasshopper Primer itself, it is available here: [Put link here]
 
 --
 ###Getting Started###
