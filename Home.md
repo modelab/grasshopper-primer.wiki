@@ -1,2 +1,2 @@
 * [Getting Started](Getting-Started-with-the-Primer)
-* [How to Contribute](https://github.com/modelab/grasshopper-primer/wiki/How-to-Contribute)
+* [How to Contribute](How-to-Contribute)
