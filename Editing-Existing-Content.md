@@ -1,3 +1,3 @@
 ### Editing Existing Content ###
 
-Submitting issues...
+Please use GitHub issues for bug reports, typos, suggestions, etc. 
