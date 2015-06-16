@@ -10,6 +10,7 @@ The Grasshopper Primer is an open source project. This wiki is written for peopl
 * [Introduction to Gitbook/Github](Introduction to Gitbook)
 * [Creating a Fork](Creating a Fork)
 * [Submitting a Pull Request](Submitting a Pull Request)
+* [Markdown Formatting](Markdown Formatting)
 
 ###Ways to Contribute###
 * [Creating New Content](Creating New Content)
