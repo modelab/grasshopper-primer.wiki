@@ -19,4 +19,5 @@ The Grasshopper Primer is an open source project. This wiki is written for peopl
 
 ###Formatting Standards###
 * [Images](Formatting Images)
+* [Step-by-Step Examples](Step-by-Step Examples)
 * [Example Files](Formatting Example Files)
