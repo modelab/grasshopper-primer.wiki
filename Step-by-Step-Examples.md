@@ -8,4 +8,4 @@ These examples are formatted using Markdown as a table with three columns:
 2. Written description. Component names should be in **bold**.
 3. Image of Component, if a new component is added to the definition in the current step. 
 
-It is useful to periodically include an image of the definition, with numbered leaders for components corresponding to the step that component was placed on the canvas. If possible, also include a screenshot or image of the resulting to geometry, to allow the user to check their own progress.
+It is useful to periodically include an image of the definition, with numbered leaders for components corresponding to the step that component was placed on the canvas. If possible, also include a screenshot or image of the resulting geometry, to allow the user to check their own progress.
