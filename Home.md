@@ -20,4 +20,4 @@ If you are looking for the Grasshopper Primer itself, it is available at [grassh
 ###Formatting Standards###
 * [Images](Formatting Images)
 * [Step-by-Step Examples](Step-by-Step Examples)
-* [Example Files](Formatting Example Files)
+* [Example Files](Example .gh Files)
