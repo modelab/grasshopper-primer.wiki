@@ -6,16 +6,16 @@ If you are looking for the Grasshopper Primer itself, it is available at [grassh
 --
 **Contributing to the Grasshopper Primer**
 
+###Ways to Contribute###
+* [Creating New Content](Creating New Content)
+* [Editing Existing Content](Editing Existing Content)
+* [Translations](Translations)
+
 ###Getting Started###
 * [Introduction to Gitbook/Github](Introduction to Gitbook)
 * [Creating a Fork](Creating a Fork)
 * [Submitting a Pull Request](Submitting a Pull Request)
 * [Markdown Formatting](Markdown Formatting)
-
-###Ways to Contribute###
-* [Creating New Content](Creating New Content)
-* [Editing Existing Content](Editing Existing Content)
-* [Translations](Translations)
 
 ###Formatting Standards###
 * [Images](Formatting Images)
