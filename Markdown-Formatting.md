@@ -4,5 +4,5 @@ The Grasshopper Primer uses **Markdown** for formatting pages. Markdown allows y
 
 See the following link for help understanding how to use Markdown
 
-**Markdown Basics**  
-https://help.github.com/articles/markdown-basics/
+**Gitbook Markdown Basics**  
+http://help.gitbook.com/format/markdown.html
