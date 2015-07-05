@@ -1,5 +1,5 @@
 # Contribute to the Grasshopper Primer #
-The Grasshopper Primer is an open source project. This wiki is written for people who are interested in helping to improve the Grasshopper Primer by contributing new content or suggesting changes. 
+The Grasshopper Primer is an open source project. If you are interested in contributing new content or suggested changes, this wiki should help you get started. 
 
 If you are looking for the Grasshopper Primer itself, it is available at [grasshopperprimer.com](http://grasshopperprimer.com)
 
