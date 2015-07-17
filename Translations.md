@@ -3,7 +3,7 @@ Are you interested in creating a version of this Primer in another language? For
 
 Each language should have it's own directory within the root folder, for example:
 
-`/en`  for English
+`/en`  for English  
 `/es`  for Espanol
 
 If you are translating into a new language that the Grasshopper Primer does not yet have available, please let us know and we will create a branch for you to submit pull requests to.
