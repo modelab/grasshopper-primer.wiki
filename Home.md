@@ -3,21 +3,22 @@ The Grasshopper Primer is an open source project. If you are interested in contr
 
 If you are looking for the Grasshopper Primer itself, it is available at [grasshopperprimer.com](http://grasshopperprimer.com)
 
---
+---
+
 **Contributing to the Grasshopper Primer**
 
-###Ways to Contribute###
-* [Creating New Content](Creating New Content)
-* [Editing Existing Content](Editing Existing Content)
+### Ways to Contribute ###
+* [Creating New Content](Creating-New-Content)
+* [Editing Existing Content](Editing-Existing-Content)
 * [Translations](Translations)
 
-###Getting Started###
-* [Introduction to Gitbook/Github](Introduction to Gitbook)
-* [Creating a Fork](Creating a Fork)
-* [Submitting a Pull Request](Submitting a Pull Request)
-* [Markdown Formatting](Markdown Formatting)
+### Getting Started ###
+* [Introduction to Gitbook/Github](Introduction-to-Gitbook)
+* [Creating a Fork](Creating-a-Fork)
+* [Submitting a Pull Request](Submitting-a-Pull-Request)
+* [Markdown Formatting](Markdown-Formatting)
 
-###Formatting Standards###
-* [Images](Formatting Images)
-* [Step-by-Step Examples](Step-by-Step Examples)
-* [Example Files](Example .gh Files)
+### Formatting Standards ###
+* [Images](Formatting-Images)
+* [Step-by-Step Examples](Step-by-Step-Examples)
+* [Example Files](Example-.gh-Files)
